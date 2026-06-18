@@ -1,0 +1,41 @@
+body {
+  background-color: #e2e8f0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%; 
+  margin: 0;
+}
+
+form {
+  background-color: white;
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 250px;
+  position: relative;
+  top: 65px;
+}
+
+h3 {
+  color: white;
+  background-color: blue;
+  text-align: center;
+  padding: 10px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+#mail{
+  width: 95%;
+}
+#fname{
+  width: 95%;
+}
+#aa{
+  padding: 10px;
+  background-color: blue;
+  color: white;
+  font-size: 17px;
+}
